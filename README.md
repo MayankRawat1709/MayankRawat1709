@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on **different personal projects and learning new stuff.**
 
-- 🌱 I’m currently learning **Python and SQL**
+- 🌱 I’m currently learning **Python and Nodejs**
 
 - 💬 **If you have any question/feedback, please do not hesitate to reach out to me!**
 
